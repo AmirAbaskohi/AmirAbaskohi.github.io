@@ -28,6 +28,7 @@ When I'm not working or studying, I love getting lost in the world of novels and
 I am happy to answer any questions and chat about research/collboration! Reach me at <a href="mailto:aabaskoh@cs.ubc.ca">aabaskoh@cs.ubc.ca</a>.
 
 ## News
+- 2026.12: Our paper [*ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems*](https://arxiv.org/pdf/2612.03298) has been accepted to [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/).
 - 2026.11: We have 2 papers accepted to [EACL 2027](https://2027.eacl.org/): 🧠 [**HEDGE**](https://arxiv.org/abs/2610.38902) on efficient memory for multi-agent debate, and 🔍 [**Dual-Confidence Contrastive Decoding for Retrieval-Augmented Generation**](https://arxiv.org/abs/2607.00570) on resolving conflicting evidence in RAG.
 - 2026.09: Our paper [*SEDIMA: Cross-Run Hierarchical Insight Memory for Evolutionary Search Agents*](https://aclanthology.org/2026.realm-1.62/) is recognized as a **Spotlight Paper** at [REALM Workshop at EMNLP 2026](https://realm-workshop.github.io/).
 - 2026.09: We have 2 papers accepted to [REALM Workshop at EMNLP 2026](https://realm-workshop.github.io/): [**DeepRewind**](https://aclanthology.org/2026.realm-1.73/) on predicting and repairing premature commitments in deep research agents, and [**SEDIMA**](https://aclanthology.org/2026.realm-1.62/) on cross-run hierarchical insight memory for evolutionary search agents.
