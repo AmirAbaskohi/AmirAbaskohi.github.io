@@ -19,7 +19,7 @@ I earned my Master of Science in Computer Science from UBC with distinction (A+)
 
 Prior to that, I earned my BSc in Computer Engineering from the University of Tehran. During my undergraduate studies, I had the privilege of collaborating with [Prof. Azadeh Shakeri](https://ece.ut.ac.ir/en/~shakery), [Prof. Yadollah Yaghoobzadeh](https://yyaghoobzadeh.github.io/), and [Prof. Behnam Bahrak](https://ece.ut.ac.ir/en/~bahrak/network), enriching my academic experience.
 
-Throughout this journey, I have completed internships at **Microsoft Research**, **Huawei Research**, and **ServiceNow Research**, and collaborated with researchers at **Google**, **Meta AI**, and **Salesforce AI**. These experiences have enriched my research perspective and broadened my understanding of cutting-edge developments in natural language processing.
+Throughout this journey, I have completed internships at **Microsoft Research**, and **ServiceNow Research**, and collaborated with researchers at **Google**, **Meta AI**, **Huawei Research**, and **Salesforce AI**. These experiences have enriched my research perspective and broadened my understanding of cutting-edge developments in natural language processing.
  
 Beyond academia, I am enthusiastic about knowledge dissemination and community engagement. I share insights and discoveries through [Medium](https://medium.com/@amirhossein.abaskohi) and [YouTube](https://www.youtube.com/@amirhossein_abaskohi), fostering dialogue and knowledge exchange. I have also honed my software engineering skills through practical work, contributing to back-end development at [System Group](https://en.systemgroup.net/) in Summer 2022 and [MateMachine](https://matemachine.com/) for a year starting November 2022.
  
